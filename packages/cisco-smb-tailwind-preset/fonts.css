@@ -1,0 +1,139 @@
+@font-face {
+	font-family: 'CiscoSansTTThin';
+	src:
+		url('./fonts/CiscoSansTTThin.woff2') format('woff2'),
+		url('./fonts/CiscoSansTTThin.woff') format('woff');
+	font-weight: 100;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'CiscoSansTTThinOblique';
+	src:
+		url('./fonts/CiscoSansTTThinOblique.woff2') format('woff2'),
+		url('./fonts/CiscoSansTTThinOblique.woff') format('woff');
+	font-weight: 100;
+	font-style: oblique;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'CiscoSansTTExtraLight';
+	src:
+		url('./fonts/CiscoSansTTExtraLight.woff2') format('woff2'),
+		url('./fonts/CiscoSansTTExtraLight.woff') format('woff');
+	font-weight: 200;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'CiscoSansTTExtraLightOblique';
+	src:
+		url('./fonts/CiscoSansTTExtraLightOblique.woff2') format('woff2'),
+		url('./fonts/CiscoSansTTExtraLightOblique.woff') format('woff');
+	font-weight: 200;
+	font-style: oblique;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'CiscoSansTTLight';
+	src:
+		url('./fonts/CiscoSansTTLight.woff2') format('woff2'),
+		url('./fonts/CiscoSansTTLight.woff') format('woff');
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'CiscoSansTTLightOblique';
+	src:
+		url('./fonts/CiscoSansTTLightOblique.woff2') format('woff2'),
+		url('./fonts/CiscoSansTTLightOblique.woff') format('woff');
+	font-weight: 300;
+	font-style: oblique;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'CiscoSansTTRegular';
+	src:
+		url('./fonts/CiscoSansTTRegular.woff2') format('woff2'),
+		url('./fonts/CiscoSansTTRegular.woff') format('woff');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'CiscoSansTTRegularOblique';
+	src:
+		url('./fonts/CiscoSansTTRegularOblique.woff2') format('woff2'),
+		url('./fonts/CiscoSansTTRegularOblique.woff') format('woff');
+	font-weight: 400;
+	font-style: oblique;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'CiscoSansTTBold';
+	src:
+		url('./fonts/CiscoSansTTBold.woff2') format('woff2'),
+		url('./fonts/CiscoSansTTBold.woff') format('woff');
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'CiscoSansTTBoldOblique';
+	src:
+		url('./fonts/CiscoSansTTBoldOblique.woff2') format('woff2'),
+		url('./fonts/CiscoSansTTBoldOblique.woff') format('woff');
+	font-weight: 700;
+	font-style: oblique;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'CiscoSansTTHeavy';
+	src:
+		url('./fonts/CiscoSansTTHeavy.woff2') format('woff2'),
+		url('./fonts/CiscoSansTTHeavy.woff') format('woff');
+	font-weight: 900;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'CiscoSansTTHeavyOblique';
+	src:
+		url('./fonts/CiscoSansTTHeavyOblique.woff2') format('woff2'),
+		url('./fonts/CiscoSansTTHeavyOblique.woff') format('woff');
+	font-weight: 900;
+	font-style: oblique;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'CiscoSansTTCond';
+	src:
+		url('./fonts/CiscoSansTTCondRegular.woff2') format('woff2'),
+		url('./fonts/CiscoSansTTCondRegular.woff') format('woff');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'CiscoSansTTCondBold';
+	src:
+		url('./fonts/CiscoSansTTCondBold.woff2') format('woff2'),
+		url('./fonts/CiscoSansTTCondBold.woff') format('woff');
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}

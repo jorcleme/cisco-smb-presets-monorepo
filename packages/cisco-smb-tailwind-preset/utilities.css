@@ -1,0 +1,70 @@
+@utility glass-panel {
+	border: 1px solid var(--color-1cd-glass-border-light);
+	background: var(--color-1cd-glass-bg-light);
+	backdrop-filter: var(--1cd-glass-blur);
+	-webkit-backdrop-filter: var(--1cd-glass-blur);
+
+	@variant dark {
+		border-color: var(--color-1cd-glass-border-dark);
+		background: var(--color-1cd-glass-bg-dark);
+	}
+}
+
+@utility glass-panel-subtle {
+	border: 1px solid var(--color-1cd-glass-border-light);
+	background: var(--color-1cd-glass-bg-l1-light);
+	backdrop-filter: var(--1cd-glass-blur);
+	-webkit-backdrop-filter: var(--1cd-glass-blur);
+
+	@variant dark {
+		border-color: var(--color-1cd-glass-border-dark);
+		background: var(--color-1cd-glass-bg-l1-dark);
+	}
+}
+
+@utility one-cisco-glow-layout {
+	position: relative;
+	isolation: isolate;
+	overflow: clip;
+
+	&::before {
+		content: '';
+		position: absolute;
+		inset: 0 0 auto;
+		top: -10rem;
+		left: 50%;
+		width: min(62rem, 110vw);
+		height: 18rem;
+		transform: translateX(-50%);
+		border-radius: 9999px;
+		background: var(--1cd-canvas-glow-ambient);
+		filter: blur(var(--1cd-canvas-glow-blur));
+		opacity: var(--1cd-canvas-glow-opacity);
+		background-blend-mode: color;
+		pointer-events: none;
+		z-index: 0;
+	}
+}
+
+@supports not (backdrop-filter: blur(1px)) {
+	.glass {
+		background: var(--1cd-surface-solid) !important;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+	}
+}
+
+@media (forced-colors: active) {
+	.glass {
+		background: Canvas;
+		border: 1px solid CanvasText;
+	}
+}

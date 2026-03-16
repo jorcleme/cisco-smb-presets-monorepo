@@ -1,0 +1,89 @@
+@layer base {
+	body {
+		font-family: var(--font-cisco-sans);
+		-webkit-font-smoothing: antialiased;
+		-moz-osx-font-smoothing: grayscale;
+	}
+
+	*,
+	*::before,
+	*::after {
+		box-sizing: border-box;
+	}
+
+	button {
+		cursor: pointer;
+	}
+
+	input::placeholder,
+	textarea::placeholder {
+		color: var(--color-muted-foreground);
+	}
+
+	input[type='checkbox'] {
+		width: 0.875rem;
+		height: 0.875rem;
+		cursor: pointer;
+		appearance: none;
+		align-self: center;
+		border-radius: 0.25rem;
+		border: 1px solid var(--color-gray-300);
+		background: var(--color-white);
+		vertical-align: middle;
+		transition: all 0.15s ease;
+		display: inline-block;
+		position: relative;
+	}
+
+	:is(.dark, .dark *) input[type='checkbox'] {
+		border-color: var(--color-gray-600);
+		background: var(--color-gray-800);
+	}
+
+	input[type='checkbox']:focus {
+		outline: none;
+		box-shadow: 0 0 0 2px var(--color-blue-500);
+	}
+
+	input[type='checkbox']:after {
+		content: '';
+		display: block;
+		width: 100%;
+		height: 100%;
+		opacity: 0;
+		transition: opacity 0.2s;
+		position: absolute;
+		top: 0;
+		left: 0;
+		pointer-events: none;
+		background: url('data:image/svg+xml;utf8,<svg viewBox="0 0 16 16" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M4 8l3 3l5-5"/></svg>')
+			center/80% no-repeat;
+	}
+
+	input[type='checkbox']:checked:after {
+		opacity: 1;
+	}
+
+	input:where([type='text']),
+	input:where(:not([type])),
+	input:where([type='email']),
+	input:where([type='url']),
+	input:where([type='password']),
+	input:where([type='number']),
+	input:where([type='date']),
+	input:where([type='datetime-local']),
+	input:where([type='month']),
+	input:where([type='search']),
+	input:where([type='tel']),
+	input:where([type='time']),
+	input:where([type='week']),
+	select:where([multiple]),
+	textarea,
+	select {
+		&:focus {
+			border: none;
+			outline: 0;
+			--tw-ring-color: transparent !important;
+		}
+	}
+}

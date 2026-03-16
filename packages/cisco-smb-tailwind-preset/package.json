@@ -1,0 +1,29 @@
+{
+	"name": "cisco-smb-tailwind-preset",
+	"version": "0.1.0",
+	"description": "Cisco SMB Tailwind CSS v4 design system preset — One Cisco Design tokens, fonts, variants, and utilities",
+	"license": "UNLICENSED",
+	"type": "module",
+	"style": "./index.css",
+	"exports": {
+		".": "./index.css",
+		"./theme": "./theme.css",
+		"./variants": "./variants.css",
+		"./fonts": "./fonts.css",
+		"./semantic": "./semantic.css",
+		"./base": "./base.css",
+		"./utilities": "./utilities.css"
+	},
+	"files": [
+		"*.css",
+		"fonts/"
+	],
+	"scripts": {
+		"lint": "prettier --check \"*.css\"",
+		"build": "echo \"CSS-only preset — no build step\"",
+		"check": "tailwindcss -i index.css -o /dev/null"
+	},
+	"peerDependencies": {
+		"tailwindcss": "^4.0"
+	}
+}

@@ -1,0 +1,138 @@
+:root {
+	--color-1cd-canvas: var(--color-1cd-canvas-dark);
+	--color-1cd-surface: var(--color-1cd-surface-dark);
+	--color-1cd-surface-solid: var(--color-1cd-surface-solid-dark);
+	--color-1cd-surface-raised: var(--color-1cd-surface-raised-dark);
+	--color-1cd-glass-bg: var(--color-1cd-glass-bg-dark);
+	--color-1cd-glass-bg-l1: var(--color-1cd-glass-bg-l1-dark);
+	--color-1cd-glass-bg-l2: var(--color-1cd-glass-bg-l2-dark);
+	--color-1cd-glass-border: var(--color-1cd-glass-border-dark);
+	--color-1cd-text-primary: var(--color-1cd-text-primary-dark);
+	--color-1cd-text-secondary: var(--color-1cd-text-secondary-dark);
+	--color-1cd-text-tertiary: var(--color-1cd-text-tertiary-dark);
+	--color-1cd-input-bg: var(--color-1cd-input-bg-dark);
+	--color-1cd-input-border: var(--color-1cd-input-border-dark);
+	--color-1cd-input-text: var(--color-1cd-input-text-dark);
+	--color-1cd-input-placeholder: var(--color-1cd-input-placeholder-dark);
+
+	--1cd-canvas: var(--color-1cd-canvas);
+	--1cd-surface: var(--color-1cd-surface);
+	--1cd-surface-solid: var(--color-1cd-surface-solid);
+	--1cd-surface-raised: var(--color-1cd-surface-raised);
+
+	--1cd-glass-bg: var(--color-1cd-glass-bg);
+	--1cd-glass-bg-l1: var(--color-1cd-glass-bg-l1);
+	--1cd-glass-bg-l2: var(--color-1cd-glass-bg-l2);
+	--1cd-glass-border: var(--color-1cd-glass-border);
+	--1cd-glass-blur: blur(var(--blur-1cd-glass)) saturate(180%);
+
+	--1cd-sheen-color: var(--color-1cd-sheen);
+	--1cd-sheen-border: 1px solid var(--color-1cd-sheen);
+	--1cd-sheen-shadow: var(--shadow-1cd-sheen);
+
+	--1cd-glow-from: var(--color-1cd-glow-from);
+	--1cd-glow-to: var(--color-1cd-glow-to);
+	--1cd-glow-gradient: linear-gradient(
+		135deg,
+		var(--color-1cd-glow-to),
+		var(--color-1cd-glow-from)
+	);
+	--1cd-canvas-glow-ambient: linear-gradient(
+		135deg,
+		var(--1cd-glow-to) 0%,
+		var(--1cd-glow-from) 52%,
+		color-mix(in srgb, var(--1cd-glow-to) 70%, transparent) 100%
+	);
+	--1cd-canvas-glow-blur: 300px;
+	--1cd-canvas-glow-opacity: 0.18;
+
+	--1cd-text-primary: var(--color-1cd-text-primary);
+	--1cd-text-secondary: var(--color-1cd-text-secondary);
+	--1cd-text-tertiary: var(--color-1cd-text-tertiary);
+	--1cd-text-on-brand: var(--color-1cd-text-on-brand);
+
+	--1cd-brand: var(--color-1cd-brand);
+	--1cd-brand-hover: var(--color-1cd-brand-hover);
+	--1cd-brand-active: var(--color-1cd-brand-active);
+	--1cd-focus-ring: var(--color-1cd-focus-ring);
+
+	--1cd-success: var(--color-1cd-success);
+	--1cd-warning: var(--color-1cd-warning);
+	--1cd-error: var(--color-1cd-error);
+	--1cd-info: var(--color-1cd-info);
+
+	--1cd-input-bg: var(--color-1cd-input-bg);
+	--1cd-input-border: var(--color-1cd-input-border);
+	--1cd-input-border-focus: var(--color-1cd-input-border-focus);
+	--1cd-input-text: var(--color-1cd-input-text);
+	--1cd-input-placeholder: var(--color-1cd-input-placeholder);
+
+	scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+	scrollbar-width: thin;
+}
+
+:root.light {
+	--color-1cd-canvas: var(--color-1cd-canvas-light);
+	--color-1cd-surface: var(--color-1cd-surface-light);
+	--color-1cd-surface-solid: var(--color-1cd-surface-solid-light);
+	--color-1cd-surface-raised: var(--color-1cd-surface-raised-light);
+	--color-1cd-glass-bg: var(--color-1cd-glass-bg-light);
+	--color-1cd-glass-bg-l1: var(--color-1cd-glass-bg-l1-light);
+	--color-1cd-glass-bg-l2: var(--color-1cd-glass-bg-l2-light);
+	--color-1cd-glass-border: var(--color-1cd-glass-border-light);
+	--color-1cd-text-primary: var(--color-1cd-text-primary-light);
+	--color-1cd-text-secondary: var(--color-1cd-text-secondary-light);
+	--color-1cd-text-tertiary: var(--color-1cd-text-tertiary-light);
+	--1cd-canvas-glow-ambient: linear-gradient(
+		135deg,
+		var(--1cd-glow-to) 0%,
+		var(--1cd-glow-from) 52%,
+		color-mix(in srgb, var(--1cd-glow-to) 70%, transparent) 100%
+	);
+	--1cd-canvas-glow-blur: 300px;
+	--1cd-canvas-glow-opacity: 0.08;
+
+	--color-1cd-input-bg: var(--color-1cd-input-bg-light);
+	--color-1cd-input-border: var(--color-1cd-input-border-light);
+	--color-1cd-input-text: var(--color-1cd-input-text-light);
+	--color-1cd-input-placeholder: var(--color-1cd-input-placeholder-light);
+
+	scrollbar-color: rgba(0, 0, 0, 0.2) transparent;
+}
+
+:root.dark {
+	--color-1cd-canvas: var(--color-1cd-canvas-dark);
+	--color-1cd-surface: var(--color-1cd-surface-dark);
+	--color-1cd-surface-solid: var(--color-1cd-surface-solid-dark);
+	--color-1cd-surface-raised: var(--color-1cd-surface-raised-dark);
+	--color-1cd-glass-bg: var(--color-1cd-glass-bg-dark);
+	--color-1cd-glass-bg-l1: var(--color-1cd-glass-bg-l1-dark);
+	--color-1cd-glass-bg-l2: var(--color-1cd-glass-bg-l2-dark);
+	--color-1cd-glass-border: var(--color-1cd-glass-border-dark);
+	--color-1cd-text-primary: var(--color-1cd-text-primary-dark);
+	--color-1cd-text-secondary: var(--color-1cd-text-secondary-dark);
+	--color-1cd-text-tertiary: var(--color-1cd-text-tertiary-dark);
+	--1cd-canvas-glow-ambient: linear-gradient(
+		135deg,
+		var(--1cd-glow-to) 0%,
+		var(--1cd-glow-from) 52%,
+		color-mix(in srgb, var(--1cd-glow-to) 70%, transparent) 100%
+	);
+	--1cd-canvas-glow-blur: 300px;
+	--1cd-canvas-glow-opacity: 0.18;
+
+	--color-1cd-input-bg: var(--color-1cd-input-bg-dark);
+	--color-1cd-input-border: var(--color-1cd-input-border-dark);
+	--color-1cd-input-text: var(--color-1cd-input-text-dark);
+	--color-1cd-input-placeholder: var(--color-1cd-input-placeholder-dark);
+
+	scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+}
+
+html {
+	background-color: var(--1cd-canvas);
+	color: var(--1cd-text-primary);
+	transition:
+		background-color 0.25s ease,
+		color 0.25s ease;
+}
